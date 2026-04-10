@@ -1,0 +1,169 @@
+{
+  "runId": "run-1775717972465",
+  "timestamp": "2026-04-09T06:59:32.465Z",
+  "tests": {
+    "[chromium] Login.spec.js::Negative Scenario for login": {
+      "testId": "[chromium] Login.spec.js::Negative Scenario for login",
+      "title": "Negative Scenario for login",
+      "file": "Login.spec.js",
+      "status": "passed",
+      "duration": 6794,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 367,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create context",
+          "duration": 29,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 248,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/index.html\"",
+          "duration": 2039,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('#signin_button')",
+          "duration": 343,
+          "category": "pw:api"
+        },
+        {
+          "title": "Type \"invalid username\" getByRole('textbox', { name: 'Login' })",
+          "duration": 109,
+          "category": "pw:api"
+        },
+        {
+          "title": "Type \"invalid password\" locator('#user_password')",
+          "duration": 118,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('text=Sign in')",
+          "duration": 553,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for timeout",
+          "duration": 3002,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Close context",
+          "duration": 161,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\Login-Login-Logout-Flow-smoke-Negative-Scenario-for-login-chromium\\video.webm"
+        ],
+        "traces": [],
+        "custom": []
+      }
+    },
+    "[chromium] Login.spec.js::Positive Scenario for login + logout-TC_001": {
+      "testId": "[chromium] Login.spec.js::Positive Scenario for login + logout-TC_001",
+      "title": "Positive Scenario for login + logout-TC_001",
+      "file": "Login.spec.js",
+      "status": "passed",
+      "duration": 7817,
+      "retry": 0,
+      "steps": [
+        {
+          "title": "Create context",
+          "duration": 7,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 323,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/index.html\"",
+          "duration": 2195,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Click locator('#signin_button')",
+          "duration": 391,
+          "category": "pw:api"
+        },
+        {
+          "title": "Type \"username\" getByRole('textbox', { name: 'Login' })",
+          "duration": 68,
+          "category": "pw:api"
+        },
+        {
+          "title": "Type \"password\" locator('#user_password')",
+          "duration": 43,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click locator('text=Sign in')",
+          "duration": 1517,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for load state \"networkidle\"",
+          "duration": 525,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/\"",
+          "duration": 422,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for load state \"networkidle\"",
+          "duration": 510,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByText('username')",
+          "duration": 89,
+          "category": "pw:api"
+        },
+        {
+          "title": "Click getByRole('link', { name: 'Logout' })",
+          "duration": 604,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for load state \"networkidle\"",
+          "duration": 522,
+          "category": "pw:api"
+        },
+        {
+          "title": "Wait for load state \"load\"",
+          "duration": 1,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 247,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_Training\\test-results\\Login-Login-Logout-Flow-sm-2d2c3-rio-for-login-logout-TC-001-chromium\\video.webm"
+        ],
+        "traces": [],
+        "custom": []
+      }
+    }
+  }
+}

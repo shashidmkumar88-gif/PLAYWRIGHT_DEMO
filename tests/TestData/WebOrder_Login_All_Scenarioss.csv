@@ -1,0 +1,59 @@
+test_case,uname,pass,Exp_Result
+TC1,Tester,test,List of All Orders
+TC2,Tester1,test,Invalid Login or Password.
+TC3,Tester, ,Invalid Login or Password.
+TC4, ,test,Invalid Login or Password.
+TC5,Tester,test1,Invalid Login or Password.
+
+
+
+{
+      name: 'chrome',
+      use: {
+        ...devices['Desktop Chrome'],
+        viewport:{width:1536,height:864},
+        //viewport: null,
+        //colorScheme: 'dark',
+        launchOptions: {
+          //slowMo: 1000,
+           //args:["--start-fullscreen"]
+           //args:["--start-maximized"]
+        }
+      },
+    },
+
+
+--------------------------Adding Project First time--------------------------------
+1.git init - to create empty repository
+
+2.git remote add origin "https://github.com/abhikdixit/Selenium_WebDriver_Latest.git"
+
+3. git status
+
+4. git add -A ( this to add all file in remote repository
+
+Before doing commit, first time you need to execute these below command
+git config --global user.name "abhikdixit"
+git config --global user.email "abhinay.dixit@hotmail.com"
+
+now run commit command
+-----------------------------------Push command-------------------
+5.git commit -m "Adding new project" ( this will commit to local repository)
+
+6. git push -u origin master ( this will send all command from git(local) to github(remote))
+
+it will pop-up for username and password to check-in
+
+Go to Github and you can see all file updated there ( You need to refresh)
+---------------------------------------Pull command------------------------
+Add new test case to your github repositiry and commit from there ( Using gitHub gui)
+
+Next Step -> Come to Git Bash cmd and type below command to pull the file.
+
+git pull origin master ( this will pull the new file from GitHub)
+
+
+
+
+
+https://github.com/shashidmkumar88-gif/PLAYWRIGHT_DEMO.git

@@ -1,0 +1,80 @@
+{
+  "runs": [
+    {
+      "runId": "run-1775717972465",
+      "timestamp": "2026-04-09T06:59:32.465Z"
+    },
+    {
+      "runId": "run-1775718127546",
+      "timestamp": "2026-04-09T07:02:07.546Z"
+    }
+  ],
+  "tests": {
+    "[chromium] Login.spec.js::Negative Scenario for login": [
+      {
+        "passed": true,
+        "duration": 6794,
+        "timestamp": "2026-04-09T06:59:50.263Z",
+        "runId": "run-1775717972465",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 6926,
+        "timestamp": "2026-04-09T07:02:24.938Z",
+        "runId": "run-1775718127546",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] Login.spec.js::Positive Scenario for login + logout-TC_001": [
+      {
+        "passed": true,
+        "duration": 7817,
+        "timestamp": "2026-04-09T06:59:50.263Z",
+        "runId": "run-1775717972465",
+        "skipped": false,
+        "retry": 0
+      },
+      {
+        "passed": true,
+        "duration": 7427,
+        "timestamp": "2026-04-09T07:02:24.938Z",
+        "runId": "run-1775718127546",
+        "skipped": false,
+        "retry": 0
+      }
+    ]
+  },
+  "summaries": [
+    {
+      "runId": "run-1775717972465",
+      "timestamp": "2026-04-09T06:59:32.465Z",
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 17798,
+      "passRate": 100
+    },
+    {
+      "runId": "run-1775718127546",
+      "timestamp": "2026-04-09T07:02:07.546Z",
+      "total": 2,
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 17392,
+      "passRate": 100
+    }
+  ],
+  "runFiles": {
+    "run-1775717972465": "./history-runs/run-1775717972465.json",
+    "run-1775718127546": "./history-runs/run-1775718127546.json"
+  }
+}
